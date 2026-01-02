@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors Demonstration</title>
+  <style>
+    /* --- Universal Selector --- */
+    * {
+      font-family: Arial, sans-serif;
+      box-sizing: border-box;
+    }
+
+    /* --- ID Selector --- */
+    #main-heading {
+      color: white;
+      background-color: #2980b9;
+      text-align: center;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    /* --- Class Selector --- */
+    .highlight {
+      background-color: #f1c40f;
+      color: #000;
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+
+    /* --- Descendant Selector --- */
+    div p {
+      color: #2c3e50;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* --- Group Selector --- */
+    h2, h3 {
+      color: #27ae60;
+      border-bottom: 2px solid #27ae60;
+      padding-bottom: 5px;
+    }
+
+    /* Optional styling for layout */
+    body {
+      background-color: #ecf0f1;
+      margin: 0;
+      padding: 20px;
+    }
+
+    div {
+      background-color: white;
+      padding: 20px;
+      margin: 20px auto;
+      width: 80%;
+      border: 2px solid #bdc3c7;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="main-heading">CSS Selectors Example</h1>
+
+  <div>
+    <h2>1. Universal Selector (*)</h2>
+    <p>The universal selector applies styles to <span class="highlight">all elements</span> on the page.</p>
+  </div>
+
+  <div>
+    <h2>2. Class Selector (.class)</h2>
+    <p>This text uses a <span class="highlight">class</span> selector to highlight specific parts of the content.</p>
+  </div>
+
+  <div>
+    <h2>3. ID Selector (#id)</h2>
+    <p>The heading at the top uses an <span class="highlight">ID selector</span> for unique styling.</p>
+  </div>
+
+  <div>
+    <h2>4. Descendant Selector (div p)</h2>
+    <p>This rule styles all <span class="highlight">&lt;p&gt;</span> elements inside a &lt;div&gt; container.</p>
+  </div>
+
+  <div>
+    <h3>5. Group Selector (h2, h3)</h3>
+    <p>The <span class="highlight">group selector</span> applies the same style to multiple elements like h2 and h3 at once.</p>
+  </div>
+</body>
+</html>

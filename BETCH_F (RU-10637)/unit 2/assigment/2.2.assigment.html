@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rungta College - Responsive Layout</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #f0f0f0;
+    }
+
+    header {
+      background: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      border-bottom: 4px solid #002244;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+      gap: 15px;
+      margin: 15px;
+    }
+
+    .sidebar {
+      background: #004d99;
+      color: white;
+      padding: 20px;
+      width: 25%;
+      border: 3px solid white;
+      border-radius: 8px;
+      min-height: 400px;
+      box-sizing: border-box;
+    }
+
+    .content {
+      background: white;
+      padding: 20px;
+      width: 75%;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      min-height: 400px;
+      box-sizing: border-box;
+    }
+
+    .float-container {
+      display: none;
+      margin: 15px;
+    }
+
+    .left {
+      width: 30%;
+      float: left;
+      background: #004d99;
+      color: white;
+      padding: 15px;
+      border: 3px solid white;
+      min-height: 350px;
+      box-sizing: border-box;
+    }
+
+    .right {
+      width: 70%;
+      float: left;
+      background: white;
+      padding: 15px;
+      border: 2px solid gray;
+      min-height: 350px;
+      box-sizing: border-box;
+    }
+
+    .clear {
+      clear: both;
+    }
+
+    @media (max-width:600px) {
+      .container {
+        flex-direction: column;
+      }
+      .sidebar, .content {
+        width: 100%;
+      }
+    }
+
+    @media (min-width:600px) and (max-width:900px) {
+      .container {
+        display: none;
+      }
+      .float-container {
+        display: block;
+      }
+    }
+
+    @media (min-width:900px) {
+      .float-container {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>Rungta College - Responsive Website</header>
+
+<div class="container">
+  <div class="sidebar">
+    <h2>Departments</h2>
+    <ul>
+      <li>Computer Science</li>
+      <li>Information Technology</li>
+      <li>Mechanical</li>
+      <li>Civil</li>
+      <li>Electronics</li>
+    </ul>
+  </div>
+
+  <div class="content">
+    <h1>Welcome to Rungta College</h1>
+    <p>Rungta College provides high-quality technical education, modern labs, and excellent campus facilities.</p>
+    <h2>Why Choose RCET?</h2>
+    <ul>
+      <li>Modern infrastructure</li>
+      <li>Experienced faculty</li>
+      <li>Industry collaboration</li>
+      <li>Strong placement record</li>
+    </ul>
+  </div>
+</div>
+
+<div class="float-container">
+  <div class="left">
+    <h2>Departments</h2>
+    <ul>
+      <li>Computer Science</li>
+      <li>Information Technology</li>
+      <li>Mechanical</li>
+      <li>Civil</li>
+      <li>Electronics</li>
+    </ul>
+  </div>
+
+  <div class="right">
+    <h1>Welcome to Rungta College</h1>
+    <p>Rungta College is known for skill-based learning and innovative teaching methods.</p>
+    <h2>Our Achievements</h2>
+    <ul>
+      <li>Ranked among top private institutions</li>
+      <li>Multiple awards for innovation</li>
+      <li>Research-oriented environment</li>
+    </ul>
+  </div>
+
+  <div class="clear"></div>
+</div>
+
+</body>
+</html>

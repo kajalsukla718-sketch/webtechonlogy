@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile Card </title>
+  <style>
+    /* Reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#0f172a;background:linear-gradient(135deg,#e6f0ff 0%, #f8fafc 100%);display:flex;align-items:center;justify-content:center;padding:32px}
+
+    /* Card */
+    .card{
+      width:340px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,250,255,0.98));
+      border-radius:18px;
+      box-shadow:0 10px 30px rgba(15,23,42,0.12);
+      overflow:hidden;
+      transform-origin:center;
+      transition:transform .28s ease, box-shadow .28s ease;
+    }
+    .card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(15,23,42,0.18)}
+
+    /* Header with gradient band */
+    .card__header{
+      height:120px;
+      background:linear-gradient(90deg,#6366f1 0%, #06b6d4 100%);
+      position:relative;
+    }
+    .card__avatar{
+      position:absolute;
+      bottom:-44px;
+      left:50%;
+      transform:translateX(-50%);
+      width:88px;height:88px;border-radius:50%;
+      border:4px solid #fff; background:#fff; overflow:hidden;
+      box-shadow:0 6px 18px rgba(2,6,23,0.12);
+    }
+    .card__avatar img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .card__body{padding:64px 24px 20px 24px;text-align:center}
+    .name{font-size:1.125rem;font-weight:700;color:#0b1220}
+    .title{margin-top:6px;font-size:.9rem;color:#475569}
+    .bio{margin-top:12px;font-size:.9rem;color:#334155;line-height:1.4}
+
+    /* Stats */
+    .stats{display:flex;gap:12px;margin-top:18px;justify-content:center}
+    .stat{background:linear-gradient(180deg, rgba(99,102,241,0.06), rgba(6,182,212,0.03));padding:10px 14px;border-radius:12px;min-width:76px}
+    .stat__num{font-weight:700;font-size:1rem;color:#0b1220}
+    .stat__label{font-size:.75rem;color:#64748b;margin-top:4px}
+
+    /* Actions (pure CSS interactive) */
+    .actions{display:flex;gap:10px;margin-top:18px;justify-content:center}
+    .btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600;user-select:none}
+    .btn--primary{background:#0ea5a4;color:white;box-shadow:0 6px 18px rgba(14,165,164,0.18);transition:transform .16s ease, box-shadow .16s ease}
+    .btn--primary:active{transform:translateY(1px);box-shadow:0 4px 12px rgba(14,165,164,0.14)}
+    .btn--ghost{background:transparent;border:1px solid rgba(15,23,42,0.06);color:#0b1220;transition:background .16s ease}
+    .btn--ghost:hover{background:rgba(2,6,23,0.03)}
+
+    /* Decorative focus styles for keyboard users */
+    .btn:focus{outline:3px solid rgba(99,102,241,0.18);outline-offset:2px}
+
+    /* Responsive tweak */
+    @media (max-width:380px){
+      .card{width:90vw}
+      .card__avatar{width:76px;height:76px;bottom:-38px}
+      .card__body{padding-top:58px}
+    }
+  </style>
+</head>
+<body>
+  <article class="card" aria-label="User profile card">
+    <div class="card__header" role="img" aria-hidden="true">
+      <div class="card__avatar">
+        <img src=" jatin.jpg" ,alt="Profile avatar">
+      </div>
+    </div>
+
+    <div class="card__body">
+      <div class="name">Jatin choudhary</div>
+      <div class="title">1st year student  •BTech Cs</div>
+      <p class="bio">Hi, I’m a Computer Science student with a strong interest in programming, problem-solving, and building real-world applications. I enjoy working with web technologies, learning new tools, and improving my coding skills every day..</p>
+
+      <div class="stats" role="list" aria-label="Profile statistics">
+        <div class="stat" role="listitem">
+          <div class="stat__num">100</div>
+          <div class="stat__label">Followers</div>
+        </div>
+        <div class="stat" role="listitem">
+          <div class="stat__num">12</div>
+          <div class="stat__label">Following</div>
+        </div>
+        <div class="stat" role="listitem">
+          <div class="stat__num">3</div>
+          <div class="stat__label">Projects</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn--primary" type="button">Follow</button>
+        <button class="btn btn--ghost" type="button">Message</button>
+      </div>
+    </div>
+  </article>
+</body>
+</html>

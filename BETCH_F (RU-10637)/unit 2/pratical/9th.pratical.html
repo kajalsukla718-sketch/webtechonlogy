@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jatin's Responsive Portfolio</title>
+  <style>
+    /* -------- Base (Mobile First) -------- */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #74ABE2, #5563DE);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .profile {
+      background-color: rgba(255, 255, 255, 0.15);
+      padding: 2rem;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 500px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .profile:hover {
+      transform: scale(1.03);
+    }
+
+    .profile img {
+      width: 40vw;
+      max-width: 150px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 1rem;
+    }
+
+    .profile h2 {
+      font-size: 1.4rem;
+      margin: 0.5rem 0;
+    }
+
+    .profile p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 1.5rem;
+      gap: 0.8rem;
+    }
+
+    .skills span {
+      background-color: rgba(255, 255, 255, 0.25);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+
+    .skills span:hover {
+      background-color: #fff;
+      color: #333;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      opacity: 0.7;
+    }
+
+    /* -------- Tablet View -------- */
+    @media (min-width: 600px) {
+      body {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        text-align: left;
+      }
+
+      header {
+        max-width: 40%;
+      }
+
+      .profile {
+        width: 45%;
+      }
+    }
+
+    /* -------- Desktop View -------- */
+    @media (min-width: 1024px) {
+      body {
+        padding: 5rem;
+        background: linear-gradient(135deg, #3E54AC, #00B4DB);
+      }
+
+      header h1 {
+        font-size: 3rem;
+      }
+
+      .profile {
+        max-width: 600px;
+        padding: 3rem;
+      }
+
+      .skills span {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm Jatin 👋</h1>
+    <p>Aspiring Developer | Tech Enthusiast | Problem Solver</p>
+  </header>
+
+  <section class="profile">
+    <img src="jatin.jpg" alt="Profile Picture">
+    <h2>About Me</h2>
+    <p>I love building modern, responsive, and creative web pages. Passionate about AI, coding, and design.</p>
+
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Python</span>
+      <span>Machine Learning</span>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 | Designed with 💙 by Jatin
+  </footer>
+</body>
+</html>

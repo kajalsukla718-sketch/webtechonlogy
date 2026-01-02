@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced CSS Styling page </title>
+  <style>
+    /* --- Page Background with Image --- */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1503264116251-35a269479413');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    /* --- Header Section --- */
+    header {
+      background-color: rgba(0, 0, 0, 0.6);
+      color: white;
+      text-align: center;
+      padding: 40px 0;
+      border-bottom: 4px solid #f1c40f;
+    }
+
+    /* --- Content Box (Using Box Model) --- */
+    .content-box {
+      background-color: rgba(255, 255, 255, 0.9);
+      width: 80%;
+      margin: 40px auto;
+      padding: 30px;
+      border: 5px solid #2980b9;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .content-box h2 {
+      color: #2980b9;
+      text-align: center;
+    }
+
+    /* --- Paragraph styling --- */
+    .content-box p {
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    /* --- Footer --- */
+    footer {
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: white;
+      padding: 15px;
+      border-top: 4px solid #f1c40f;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Styled Webpage</h1>
+    <p>Learning Advanced CSS Concepts</p>
+  </header>
+
+  <div class="content-box">
+    <h2>About CSS Box Model</h2>
+    <p>The CSS Box Model defines how elements are displayed and how space is distributed. It includes margins, borders, padding, and the actual content.</p>
+    <p>Here, we have used borders to define the edge, padding to create space inside, and margin to create space outside the box.</p>
+  </div>
+
+  <footer>
+    <p>© 2025 Designed by Jatin</p>
+  </footer>
+</body>
+</html>
